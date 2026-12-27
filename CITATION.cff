@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying preprint when using the verification program."
+type: software
+title: "Transfer from auxiliary fields and the integral equivariant Tamagawa number conjecture for Tate twists"
+version: "1.0.0"
+date-released: "2026-12-28"
+authors: &authors
+  - family-names: Wu
+    given-names: Peiwei
+    orcid: "https://orcid.org/0009-0008-3096-1669"
+  - &correspondent
+    family-names: Peng
+    given-names: Qian
+    email: qianpeng@student.unimelb.edu.au
+    orcid: "https://orcid.org/0009-0009-2486-2485"
+contact:
+  - *correspondent
+keywords:
+  - equivariant Tamagawa number conjecture
+  - Tate twists
+  - integral determinants
+  - group rings
+  - transfer
+preferred-citation:
+  type: unpublished
+  title: "Transfer from auxiliary fields and the integral equivariant Tamagawa number conjecture for Tate twists"
+  authors: *authors
+  year: 2026
+  month: 12
+  date-released: "2026-12-28"
+  notes: "Mathematics preprint."
