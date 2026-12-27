@@ -55,3 +55,7 @@ tectonic main.tex
 ```
 
 The PDF creation time may change on recompilation, so a rebuilt PDF can have a different checksum.
+
+## Lean 4 Stage-1 formalization archive (`v1.0.1`)
+
+The archive `nonabelian-etnc-pp-commutator-lean4-v101.tar.gz` accompanies this release with a Stage-1 Lean 4 formalization (algebraic core only; global arithmetic and analytic arguments remain in the manuscript) of the finite-group Sylow structure ($P^p \cap [P,P] = 1$), transfer image, group-ring orbit/fiber divisibility, descent lemmas, Eisenstein/Fourier kernels, and Heisenberg $U_3(\mathbb{F}_3)$ determinant obstruction core (81 named theorems across 10 submodules, 17,642 declarations independently checked under `lake --wfail build`, `lean4checker`, and `nanoda_bin` using only standard axioms `propext`, `Classical.choice`, `Quot.sound`). Full scope boundaries and items remaining outside Lean (global Burns--Flach classes, relative $K$-theory localization, abelian CM vanishing inputs, $p$-adic logarithm convergence, and global class field theory) are documented in `LEAN_BUNDLE/SCOPE.md`.
